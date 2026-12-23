@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Секретный доступ</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <h1>Введите пароль</h1>
+    <form id="login-form">
+      <input type="password" id="password-input" placeholder="Пароль..." required>
+      <button type="submit">Войти</button>
+    </form>
+    
+    <p id="error-msg" class="error"></p>
+
+    <div id="secret-block" class="hidden">
+      <p>Доступ разрешён!</p>
+      <a href="https://www.youtube.com/watch?v=Y-uxPGrIDHU" target="_blank" rel="noopener noreferrer" class="secret-link">
+        Открыть видео
+      </a>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
